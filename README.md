@@ -1,6 +1,6 @@
 # Hi, I'm Tobi (NaKip) 👋
 
-I build small, working **GenLayer Intelligent Contracts** and the web apps around them, all built and tested on GenLayer Studio. Each repo has a README that says what the project does and what it does not do.
+Shipped lean, deterministic-ish GenLayer ICs + thin frontends; end-to-end verified in-loop. GenLayer Studio native: spun up, executed, and stress-checked in the sandbox. Each repo documents its happy path, edge cases, and explicit out-of-scope constraints in README.md
 
 **Building on:** [GenLayer](https://www.genlayer.com)
 
