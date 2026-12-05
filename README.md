@@ -1,6 +1,6 @@
 # Hi, I'm Tobi (NaKip) 👋
 
-I build small, working **GenLayer Intelligent Contracts** and the web apps around them. Each project is deployed, tested with real transactions on GenLayer Studio, and written up with its limits stated plainly.
+I build small, working **GenLayer Intelligent Contracts** and the web apps around them, all built and tested on GenLayer Studio. Each repo has a README that says what the project does and what it does not do.
 
 **Building on:** [GenLayer](https://www.genlayer.com)
 
@@ -14,9 +14,17 @@ I like contracts where several validators read something from the web and have t
 |---|---|---|
 | **LicenseScout** | Paste a GitHub repo. Validators read its license and must agree on it (MIT, Apache-2.0, BSD, GPL). The quote has to appear on the page. | [contract](https://github.com/Obitotobi1/licensescout) · [app](https://github.com/Obitotobi1/licensescout-app) · [live](https://obitotobi1.github.io/licensescout-app/) |
 | **TriageDesk** | A public inbox: validators sort each ticket into BUG, FEATURE, QUESTION or SPAM. | [contract](https://github.com/Obitotobi1/triagedesk) · [app](https://github.com/Obitotobi1/triagedesk-app) |
-| **NumberFeed** | Register a web page, and validators read a number from it and must agree within 1%. Alerts on big changes. | [app](https://github.com/Obitotobi1/numberfeed-app) |
-| **PledgeBoard** | Public pledges with deadlines, confirmed only when the evidence page proves it. | [repo](https://github.com/Obitotobi1/pledgeboard) |
-| **Work Verifier** | Live-tested in GenLayer Studio: APPROVED, REJECTED and NEEDS_REVIEW. | [repo](https://github.com/Obitotobi1/GenLayer-Work-Verifier) |
+| **NumberFeed** | A tiny oracle: validators read a number from a web page and must agree within 1%. Alerts on big changes. | [contract](https://github.com/Obitotobi1/numberfeed) · [app](https://github.com/Obitotobi1/numberfeed-app) |
+| **DisputeCourt** | Open a dispute, get a validator-consensus verdict, appeal once, and build an on-chain win/loss record. | [contract](https://github.com/Obitotobi1/dispute-judge) · [app](https://github.com/Obitotobi1/dispute-court-app) |
+| **QuorumVote** | Polls where validators grade each answer against a rubric. Only passing answers count. | [contract](https://github.com/Obitotobi1/quorumvote) · [app](https://github.com/Obitotobi1/quorumvote-app) |
+| **CallBook** | A public track record for predictions, with fixed hit and miss conditions, settled by validators with a quote from the page. | [contract](https://github.com/Obitotobi1/callbook-contract) · [app](https://github.com/Obitotobi1/callbook) |
+| **PageWatch** | Watch a key sentence on a public page. Validators confirm it, anyone can re-check, and the history is on-chain. | [contract](https://github.com/Obitotobi1/pagewatch-contract) · [app](https://github.com/Obitotobi1/pagewatch) |
+| **PledgeBoard** | Public pledges with deadlines, confirmed only when the evidence page proves it. | [contract](https://github.com/Obitotobi1/pledgeboard-contract) · [app](https://github.com/Obitotobi1/pledgeboard) |
+| **ProofLink** | Prove a wallet controls a public web page: validators fetch the page and agree that a wallet-bound code is on it. | [contract](https://github.com/Obitotobi1/prooflink-contract) · [app](https://github.com/Obitotobi1/prooflink) |
+| **SourceCheck** | Check whether a web page really supports a claim. Validators read the live page and agree on a verdict, with a quote. | [contract](https://github.com/Obitotobi1/sourcecheck-contract) · [repo](https://github.com/Obitotobi1/sourcecheck) |
+| **Bounty Board** | Pays out GitHub issue bounties after validators check the merged pull request. | [repo](https://github.com/Obitotobi1/bounty-board) |
+| **Parametric Payout** | Web-verified parametric payouts, using a tolerance-based validator equivalence rule. | [repo](https://github.com/Obitotobi1/GenLayer-Parametric-Payout) |
+| **Work Verifier** | Evaluates a written submission against a fixed checklist: APPROVED, REJECTED or NEEDS_REVIEW. | [repo](https://github.com/Obitotobi1/GenLayer-Work-Verifier) |
 
 ## How I build
 
