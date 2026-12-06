@@ -1,6 +1,6 @@
 # Hi, I'm Tobi (NaKip) 👋
 
-GenLayer Intelligent Contracts (Python, GenVM) with lightweight web frontends. Built and tested on GenLayer Studio: validator consensus on web data, quote-backed verdicts, and read-back verification of every write. Each repo's README documents behavior, edge cases and known limits.
+GenLayer Intelligent Contracts (Python, GenVM) with lightweight web frontends, built and tested on GenLayer Studio. Each repo's README documents behavior, edge cases and known limits.
 
 
 **Building on:** [GenLayer](https://www.genlayer.com)
