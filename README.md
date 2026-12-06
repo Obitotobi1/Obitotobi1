@@ -1,7 +1,6 @@
 # Hi, I'm Tobi (NaKip) 👋
 
-Shipped lean, deterministic-ish GenLayer ICs + thin frontends; end-to-end verified in-loop. GenLayer Studio native: spun up, executed, and stress-checked in the sandbox. Each repo documents its happy path, edge cases, and explicit out-of-scope constraints in README.md
-
+GenLayer Intelligent Contracts (Python, GenVM) with lightweight web frontends. Built and tested on GenLayer Studio: validator consensus on web data, quote-backed verdicts, and read-back verification of every write. Each repo's README documents behavior, edge cases and known limits.
 **Building on:** [GenLayer](https://www.genlayer.com)
 
 ---
