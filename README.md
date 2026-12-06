@@ -9,7 +9,7 @@ GenLayer Intelligent Contracts (Python, GenVM) with lightweight web frontends. B
 
 ## What I build
 
-I like contracts where several validators read something from the web and have to **agree** before anything is saved, with safety checks so the model can't just make things up.
+My contracts use validator consensus (equivalence principle) on non-deterministic inputs such as live web pages and LLM judgments. State is written only when validators agree, and outputs are constrained: quotes must appear in the source page, rules come from fixed tables, and every write is verified by a read-back.
 
 | Project | What it does | Code |
 |---|---|---|
